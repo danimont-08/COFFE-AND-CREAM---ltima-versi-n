@@ -1,0 +1,73 @@
+.container {
+  padding: 2rem;
+  background: #FFF8F0;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.titulo {
+  font-size: 2rem;
+  color: #2F1B14;
+  margin-bottom: 1rem;
+}
+
+.texto {
+  color: #805a48;
+  margin-bottom: 2rem;
+}
+
+.boton {
+  width: 100%;
+  padding: 16px;
+  background: #C49781;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.volver {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #C49781;
+  color: #C49781;
+  background: transparent;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.mensaje {
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.ok {
+  background: #d3fad2;
+  color: #1a6b26;
+}
+
+.error {
+  background: #ffd2d2;
+  color: #8b1c1c;
+}
+
+.boton:hover {
+  background: #a67862;
+}
+
+.volver:hover {
+  background: #C49781;
+  color: white;
+}
+
+.container {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

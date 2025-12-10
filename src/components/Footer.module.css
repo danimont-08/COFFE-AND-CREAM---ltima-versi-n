@@ -1,0 +1,30 @@
+:root {
+  --coffee-primary: #c49781;
+  --coffee-dark: #2f1b14;
+}
+
+.footer {
+  text-align: center;
+  padding: 25px;
+  background: var(--coffee-dark);
+  color: white;
+  margin-top: 40px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    font-size: 13px;
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    font-size: 12px;
+    padding: 15px;
+  }
+}

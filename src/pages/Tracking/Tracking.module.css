@@ -1,0 +1,52 @@
+.container {
+  padding: 2rem;
+  background: var(--coffee-cream, #fff8f0);
+  min-height: 70vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+  color: var(--coffee-dark, #2f1b14);
+  margin-bottom: 1rem;
+}
+
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cancelBtn, .acceptBtn, .volverBtn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cancelBtn {
+  background: transparent;
+  border: 2px solid #c49781;
+  color: var(--coffee-dark, #2f1b14);
+}
+
+.acceptBtn {
+  background: var(--coffee-primary, #c49781);
+  color: white;
+}
+
+.volverBtn {
+  background: transparent;
+  border: 2px dashed #ccc;
+  color: var(--coffee-dark, #2f1b14);
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 1rem;
+  }
+  .actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,136 @@
+.container {
+  min-height: 100vh;
+  width: 100%;
+  background: url('/src/imagenes/FONDO_OSCURO.png') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-radius: 18px;
+  padding: 2.2rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 0.7rem;
+}
+
+.brand {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.4rem;
+  color: var(--coffee-dark);
+  display: block;
+  margin-top: -8px;
+}
+
+.form {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+}
+
+input {
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #d4c7c1;
+  border-radius: 10px;
+  background: white;
+  font-size: 1rem;
+  width: 100%;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--coffee-primary);
+}
+
+/* MOSTRAR CONTRASEÑA */
+.passwordContainer {
+  position: relative;
+  width: 100%;
+}
+
+.toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.button {
+  margin-top: 1.6rem;
+  padding: 13px;
+  background: linear-gradient(45deg, #2f1b14, #4a2b20);
+  color: white;
+  border: none;
+  border-radius: 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.error, .success {
+  margin-top: 1rem;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.error {
+  background: #ffe6e6;
+  color: #d63031;
+}
+
+.success {
+  background: #e6ffe8;
+  color: #2e7d32;
+}
+
+.link {
+  color: var(--coffee-primary);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .card {
+    padding: 1.8rem;
+  }
+
+  .brand {
+    font-size: 2.1rem;
+  }
+
+  .title {
+    font-size: 1.7rem;
+  }
+}

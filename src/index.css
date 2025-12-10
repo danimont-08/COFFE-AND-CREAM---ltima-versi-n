@@ -1,0 +1,8 @@
+@import "./estilos/variables.css";
+
+* { box-sizing: border-box; margin:0; padding:0; }
+html,body,#root { height:100%; }
+body { font-family: var(--fuente-base); background: var(--c-clar2); color: var(--c-primario); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+
+:focus { outline: 3px solid rgba(180,164,144,0.25); outline-offset:2px; }
+

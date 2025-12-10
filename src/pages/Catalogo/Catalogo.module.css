@@ -1,0 +1,108 @@
+.container {
+  padding: 2rem;
+  background: #FFF8F0;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.titulo {
+  font-size: 2rem;
+  color: #2F1B14;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.filtros {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.filtros button {
+  padding: 8px 18px;
+  background: #E8D5C4;
+  color: #2F1B14;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.25s;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filtros button:hover {
+  background: #d6c0ab;
+}
+
+.activo {
+  background: #2F1B14 !important;
+  color: white !important;
+  transform: scale(1.05);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: 0.25s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.precio {
+  display: block;
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  color: #c49781;
+  text-align: center;
+  font-weight: bold;
+}
+
+.boton {
+  background: #2F1B14;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+  font-size: 1rem;
+}
+
+.boton:hover {
+  background: #a67862;
+}
+
+.vacio {
+  text-align: center;
+  color: #6a4e23;
+  font-size: 1.2rem;
+  margin-top: 2rem;
+}
+
+.cargando {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #6a4e23;
+  margin-top: 2rem;
+}

@@ -1,0 +1,282 @@
+:root {
+  --coffee-primary: #c49781;
+  --coffee-dark: #2f1b14;
+  --coffee-cream: #fff8f0;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--coffee-cream);
+  font-family: "Poppins", sans-serif;
+}
+
+.hero {
+  width: 100%;
+  height: 420px;
+  background: url("/src/imagenes/HEADER_IMG.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroContent {
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.cta {
+  padding: 14px 24px;
+  background: var(--coffee-dark);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-top: 230px;        
+  transform: translateY(20px); 
+}
+
+
+.cta:hover {
+  background: #1f120c;
+}
+
+.descuento {
+  background: var(--coffee-primary);
+  margin: 20px auto;
+  width: 90%;
+  padding: 15px;
+  text-align: center;
+  border-radius: 15px;
+  font-weight: bold;
+  color: var(--coffee-dark);
+}
+
+.error {
+  width: 90%;
+  margin: auto;
+  padding: 15px;
+  background: #ffe0e0;
+  color: #912626;
+  border-left: 5px solid red;
+  border-radius: 10px;
+}
+
+.donaciones {
+  background: #fff4e8;
+  margin: 2.5rem auto;
+  padding: 2rem;
+  border-radius: 18px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.donaTitulo {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #8b5a3a;
+}
+
+.donaTexto {
+  font-size: 1rem;
+  color: #5a3f2e;
+}
+
+.donaProgressContainer {
+  width: 100%;
+  height: 14px;
+  background: #e0c9ba;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.donaProgress {
+  height: 100%;
+  background: #c49781;
+  transition: width 0.4s ease;
+}
+
+.donaMeta {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.donaHechas {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: #7b4d32;
+  font-weight: bold;
+}
+
+.seccion {
+  width: 90%;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.tituloSeccion {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--coffee-dark);
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.gridProductos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h4 {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 14px;
+  margin: 10px 0;
+  color: #444;
+}
+
+.imagen {
+  width: 100%;
+  border-radius: 15px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.precio {
+  display: block;
+  margin: 10px 0 15px;
+  color: var(--coffee-primary);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.botonComprar {
+  background: var(--coffee-dark);
+  color: white;
+  padding: 10px 16px;
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-top: auto;
+  transition: 0.2s;
+}
+
+.botonComprar:hover {
+  background: #1f120c;
+}
+
+.bannerPedido {
+  width: 90%;
+  margin: 15px auto;
+  padding: 15px 20px;
+  background: var(--coffee-primary);
+  color: var(--coffee-dark);
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.2s;
+  text-align: center;
+}
+
+.bannerPedido:hover {
+  background: #d9b39d;
+}
+
+.bannerActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.cancelBtn,
+.acceptBtn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  background: transparent;
+  color: var(--coffee-dark);
+  border: 2px solid var(--coffee-dark);
+}
+
+.acceptBtn {
+  background: var(--coffee-dark);
+  color: white;
+  border: 2px solid var(--coffee-dark);
+}
+
+@media (max-width: 800px) {
+  .hero {
+    height: 300px;
+  }
+
+  .heroContent h2 {
+    font-size: 28px;
+  }
+
+  .cta {
+    font-size: 15px;
+    padding: 10px 18px;
+  }
+}
+
+@media (max-width: 800px) {
+  .cta {
+    margin-top: 150px;
+    transform: translateY(10px);
+    font-size: 15px;
+    padding: 10px 18px;
+  }
+}
+
+@media (max-width: 500px) {
+  .cta {
+    margin-top: 15px;
+    transform: translateY(5px);
+  }
+}
+
+
+@media (max-width: 540px) {
+  .bannerActions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  .card {
+    padding: 12px;
+  }
+
+  .imagen {
+    height: 150px;
+  }
+}
+
+.footer {
+  margin-top: 40px;
+}
